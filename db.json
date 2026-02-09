@@ -1,0 +1,328 @@
+{
+  "login": {
+    "id": 1,
+    "full_name": "Bivav Raj Satyal",
+    "account_setup": true,
+    "email": "bivavraj@gmail.com",
+    "account_name": "Bivav's Farm",
+    "password": "12345"
+  },
+  "hay_vision": [],
+  "all_events": [
+    {
+      "id": 1,
+      "vision_title": "HAY VISION",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Doug",
+      "field_name": "West 40",
+      "description": "Apply Benefit Hay",
+      "completed": false,
+      "due_date": "2022-06-11",
+      "location": {
+        "address": "West 40",
+        "lat": 39.205907,
+        "lng": -94.290529
+      }
+    },
+    {
+      "id": 2,
+      "vision_title": "GARDEN VISIONS",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Arshdeep Singh",
+      "field_name": "HOME GARDEN",
+      "description": "Apply Benefit Produce",
+      "completed": false,
+      "due_date": "2022-06-05",
+      "location": {
+        "address": "HOME GARDEN",
+        "lat": 39.223269,
+        "lng": -94.326867
+      }
+    },
+    {
+      "id": 3,
+      "vision_title": "CROP VISION",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Bivav Raj Satyal",
+      "field_name": "West 60",
+      "description": "Apply Benefit Grow",
+      "completed": false,
+      "due_date": "2022-05-05",
+      "location": {
+        "address": "West 60",
+        "lat": 39.240442,
+        "lng": -94.281826
+      }
+    },
+    {
+      "id": 4,
+      "vision_title": "HAY VISION",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Doug",
+      "field_name": "West 40",
+      "description": "Apply Benefit Hay",
+      "completed": false,
+      "due_date": "2022-06-08",
+      "location": {
+        "address": "West 40",
+        "lat": 39.18564,
+        "lng": -94.320758
+      }
+    },
+    {
+      "id": 5,
+      "vision_title": "GARDEN VISION",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Arshdeep Singh",
+      "field_name": "HOME GARDEN",
+      "description": "Apply Benefit Produce",
+      "completed": false,
+      "due_date": "2022-06-12",
+      "location": {
+        "address": "HOME GARDEN",
+        "lat": 39.175816,
+        "lng": -94.313365
+      }
+    },
+    {
+      "id": 6,
+      "vision_title": "HAY VISION",
+      "icon": "UserIcon",
+      "notification": "MdNotificationsActive",
+      "full_name": "Doug",
+      "field_name": "West 42",
+      "description": "Banana",
+      "completed": false,
+      "due_date": "2022-05-10",
+      "location": {
+        "address": "West 42",
+        "lat": 39.225907,
+        "lng": -94.390529
+      }
+    }
+  ],
+  "hay_fields": [
+    {
+      "title": "HAY VISION",
+      "field_name": "West 40",
+      "field_size": "1234",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.21548356036033,
+        "lng": -94.33172773046876
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.21548356036033,-94.33172773046876&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 4
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    },
+    {
+      "title": "HAY VISION",
+      "field_name": "asdasdddd",
+      "field_size": "232",
+      "hay_type": "asdasd",
+      "location": {
+        "address": "",
+        "lat": 39.19712733912729,
+        "lng": -94.27576612158204
+      },
+      "edit_icon": "EditIcon",
+      "location_image": "https://maps.googleapis.com/maps/api/staticmap?markers=size:mid%7Ccolor:0xCBD1D4%7C39.19712733912729,-94.27576612158204&zoom=12&size=200x115&key=AIzaSyAH6tHK7MIPtZcky4ICJ38AtS5wsLhRQoY",
+      "id": 10
+    }
+  ],
+  "all_workers": [
+    {
+      "id": 1,
+      "vision_category": "hay_vision",
+      "icon": "UserIcon",
+      "full_name": "Doug",
+      "email": "doug@gmail.com",
+      "hay_vision": false,
+      "garden_vision": false,
+      "crop_vision": true,
+      "freeze_vision": true
+    },
+    {
+      "id": 7,
+      "vision_category": "hay_vision",
+      "icon": "UserIcon",
+      "full_name": "Smith",
+      "email": "smith@gmail.com",
+      "hay_vision": true,
+      "garden_vision": false,
+      "crop_vision": true,
+      "freeze_vision": false
+    },
+    {
+      "vision_category": "hay_vision",
+      "icon": "UserIcon",
+      "full_name": "Bivav",
+      "email": "bivavraj@gmail.com",
+      "hay_vision": false,
+      "garden_vision": true,
+      "crop_vision": true,
+      "freeze_vision": false,
+      "id": 9
+    }
+  ]
+}

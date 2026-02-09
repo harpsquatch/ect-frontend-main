@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "es5",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "noFallthroughCasesInSwitch": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "useUnknownInCatchVariables": true,
+        "noEmit": true,
+        "jsx": "react-jsx"
+    },
+    "include": ["src", "src/images.d.ts", "src/framer-motion.d.ts"],
+    "files": ["src/images.d.ts"]
+}
